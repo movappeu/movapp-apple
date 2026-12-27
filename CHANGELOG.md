@@ -1,6 +1,7 @@
 Details about this file’s format at <http://keepachangelog.com/>. The change log is parsed automatically when minting releases through Fastlane, see `Fastlane/Fastfile`.
 
 ## [Unreleased]
+- Document project maintenance and update the repository links.
 
 ## [1.10.0, build 99] - 2023-12-09Z
 - Update data from movapp-apple repository at 2023-12-09 14:42:53 +0000
